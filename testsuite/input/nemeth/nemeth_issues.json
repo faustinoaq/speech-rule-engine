@@ -71,6 +71,27 @@
     },
     "nueb_12.6.3_3": {
       "input": "<mover><mrow><mi>r</mi><mo>+</mo><mi>s</mi></mrow><mo>&#x007e;</mo></mover>"
+    },
+    "issue_893_0": {
+      "input": "<math><mi>a</mi><mo>&#x2254;</mo><mi>b</mi></math>"
+    },
+    "issue_893_1": {
+      "input": "<math><mi>a</mi><mo>&#x2255;</mo><mi>b</mi></math>"
+    },
+    "issue_893_2": {
+      "input": "<math><mi>a</mi><mo>&#x2A75;</mo><mi>b</mi></math>"
+    },
+    "issue_893_3": {
+      "input": "<math><mi>a</mi><mo>&#x2A76;</mo><mi>b</mi></math>"
+    },
+    "issue_895_0": {
+      "input": "<math><munderover><mo>&#x220F;</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><mi>i</mi></math>"
+    },
+    "nemeth_16.1.2_0": {
+      "input": "<math><mo>&#x221A;</mo><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo>)</mo></math>"
+    },
+    "nemeth_23_0": {
+      "input": "<math><mi>E</mi><mo>=</mo><mi>&#x210F;</mi><mi>&#x03C9;</mi></math>"
     }
   }
 }

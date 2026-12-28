@@ -963,7 +963,7 @@
     "category": "Po",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠈⠼"
       }
     },
     "key": "204E"
@@ -1368,7 +1368,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠠⠏"
       }
     },
     "key": "220F"
@@ -1467,7 +1467,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠜"
       }
     },
     "key": "221A"
@@ -1989,7 +1989,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠂⠐⠨⠅"
       }
     },
     "key": "2254"
@@ -1998,7 +1998,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠅⠐⠐⠂"
       }
     },
     "key": "2255"
@@ -2988,7 +2988,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠙"
       }
     },
     "key": "22C4"
@@ -3150,7 +3150,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠡⠈⠐⠅⠻"
       }
     },
     "key": "22D6"
@@ -3159,7 +3159,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠡⠈⠨⠂⠻"
       }
     },
     "key": "22D7"
@@ -3168,7 +3168,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠅⠈⠐⠅⠈⠐⠅⠻"
       }
     },
     "key": "22D8"
@@ -3177,7 +3177,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠂⠈⠨⠂⠈⠨⠂⠻"
       }
     },
     "key": "22D9"
@@ -3186,7 +3186,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠅⠱⠨⠂"
       }
     },
     "key": "22DA"
@@ -3195,7 +3195,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠂⠱⠐⠅"
       }
     },
     "key": "22DB"
@@ -3222,7 +3222,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠱⠨⠐⠅"
       }
     },
     "key": "22DE"
@@ -3231,7 +3231,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠱⠨⠨⠂"
       }
     },
     "key": "22DF"
@@ -3240,7 +3240,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠌⠨⠐⠅⠱"
       }
     },
     "key": "22E0"
@@ -3249,7 +3249,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠌⠨⠨⠂⠱"
       }
     },
     "key": "22E1"
@@ -3294,7 +3294,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠅⠌⠈⠱"
       }
     },
     "key": "22E6"
@@ -3303,7 +3303,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠂⠌⠈⠱"
       }
     },
     "key": "22E7"
@@ -3312,7 +3312,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠐⠅⠌⠈⠱"
       }
     },
     "key": "22E8"
@@ -3321,7 +3321,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠨⠂⠌⠈⠱"
       }
     },
     "key": "22E9"
@@ -4194,7 +4194,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠲⠸⠫⠔⠻"
       }
     },
     "key": "29C4"
@@ -4203,7 +4203,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠲⠸⠫⠢⠻"
       }
     },
     "key": "29C5"
@@ -4851,7 +4851,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠮⠈⠫⠲⠻"
       }
     },
     "key": "2A16"
@@ -5652,7 +5652,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠈⠱⠈⠱⠨⠅"
       }
     },
     "key": "2A70"
@@ -5679,7 +5679,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠅⠈⠱"
       }
     },
     "key": "2A73"
@@ -5697,7 +5697,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠅⠐⠨⠅"
       }
     },
     "key": "2A75"
@@ -5706,7 +5706,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠅⠐⠨⠅⠐⠨⠅"
       }
     },
     "key": "2A76"
@@ -5715,7 +5715,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠨⠅⠩⠡⠡⠣⠡⠡⠻"
       }
     },
     "key": "2A77"
@@ -5841,7 +5841,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠅⠈⠱⠈⠱"
       }
     },
     "key": "2A85"
@@ -5850,7 +5850,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠂⠈⠱⠈⠱"
       }
     },
     "key": "2A86"
@@ -5859,7 +5859,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠅⠌⠱"
       }
     },
     "key": "2A87"
@@ -5868,7 +5868,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠂⠌⠱"
       }
     },
     "key": "2A88"
@@ -5877,7 +5877,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠅⠌⠈⠱⠈⠱"
       }
     },
     "key": "2A89"
@@ -5886,7 +5886,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠂⠌⠈⠱⠈⠱"
       }
     },
     "key": "2A8A"
@@ -6345,7 +6345,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠡⠈⠸⠐⠅⠻"
       }
     },
     "key": "2ABD"
@@ -6354,7 +6354,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠡⠈⠸⠨⠂⠻"
       }
     },
     "key": "2ABE"
@@ -6426,7 +6426,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠸⠨⠂⠨⠅"
       }
     },
     "key": "2AC6"
@@ -6471,7 +6471,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠸⠐⠅⠌⠨⠅"
       }
     },
     "key": "2ACB"
@@ -6480,7 +6480,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠸⠨⠂⠌⠨⠅"
       }
     },
     "key": "2ACC"
@@ -6885,7 +6885,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠐⠅⠨⠅"
       }
     },
     "key": "2AF9"

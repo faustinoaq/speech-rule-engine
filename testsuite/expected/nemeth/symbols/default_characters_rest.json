@@ -2456,10 +2456,10 @@
       "expected": ""
     },
     "⤡": {
-      "expected": ""
+      "expected": "⠫⠘⠪⠒⠒⠕"
     },
     "⤢": {
-      "expected": ""
+      "expected": "⠫⠰⠪⠒⠒⠕"
     },
     "⤣": {
       "expected": ""
@@ -3527,7 +3527,7 @@
       "expected": ""
     },
     "ℏ": {
-      "expected": ""
+      "expected": "⠈⠓"
     },
     "℔": {
       "expected": "⠳"
@@ -3539,7 +3539,7 @@
       "expected": ""
     },
     "℞": {
-      "expected": ""
+      "expected": "⠈⠠⠗"
     },
     "℟": {
       "expected": ""
